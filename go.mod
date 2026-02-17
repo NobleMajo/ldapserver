@@ -1,4 +1,4 @@
-module github.com/projectdiscovery/ldapserver
+module https://github.com/NobleMajo/ldapserver
 
 go 1.14
 
